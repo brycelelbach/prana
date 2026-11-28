@@ -77,7 +77,7 @@ struct source_location {
       iterator sink(r);
       location_generator<iterator> g;
 
-      if (!karma::generate(sink, g.component, line))
+      if (!karma::generate(sink, g.component, column))
         return "?";
       else
         return r;
