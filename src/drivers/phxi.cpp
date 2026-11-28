@@ -175,13 +175,13 @@ int main (int argc, char** argv) {
 
     if (!exists(ip)) {
       std::cerr << "error: phex expectation file '"
-                << input << "' does not exist\n";
+                << phex_input << "' does not exist\n";
       return 1;
     }
 
     else if (is_directory(ip)) {
       std::cerr << "error: phex expectation file '"
-                << input << "' is a directory\n";
+                << phex_input << "' is a directory\n";
       return 1;
     }
   }
